@@ -212,6 +212,7 @@ class Ball(GameObject):
         self.canvas.bind_all(keys[0], self.jump)
         self.canvas.bind_all(keys[1], self.left)
         self.canvas.bind_all(keys[2], self.right)
+        self.canvas.bind_all(keys[3], self.down)  # NEW: force the ball down faster
 
     def update(self, t_interval, game_objects):
         last_ball_pos = self.canvas.coords(self.id)
@@ -295,15 +296,20 @@ class Ball(GameObject):
 
     def jump(self, evt):
         if ALLOW_AIR_JUMP or self.landed:
-            self.velocity.y = -500
+            self.velocity.y = -200
             if self.sfx:
                 self.sfx.play("jump")
 
     def left(self, evt):
-        self.velocity.x -= 100
+        self.velocity.x = -220 #Made a fixed speed for left and right movement, instead of a constant acceleration
 
     def right(self, evt):
-        self.velocity.x += 100
+        self.velocity.x = 220 #Made a fixed speed for left and right movement, instead of a constant acceleration
+
+    #New: Added a button to force the ball to fall down faster, in case it gets stuck on a fan or bar
+    def down(self, evt):
+        self.velocity.y = 400
+    
 
 
 class Game:
@@ -350,7 +356,7 @@ class Game:
         self.game_objects = [
             Ball(
                 self.canvas,
-                ['<space>', 'a', 'd'],
+                ['<space>', 'a', 'd','s'],  # NEW: added 's' for down
                 self.theme["ball"],
                 sfx=self.sfx,
             ),
