@@ -26,6 +26,25 @@ The original ball physics and its use of the Collision Engine 2D library are unc
 | Space | jump |
 | R | restart |
 
+## Gameplay
+
+### Watch it in Action
+![Video Gameplay](scripts/assets/Video%20Gameplay%20for%20Going%20Down%20Game.mp4)
+### Level 1
+![Level 1](scripts/assets/Level-1.png)
+
+### Level 2
+![Level 2](scripts/assets/Level-2.png)
+
+### Level 3
+![Level 3](scripts/assets/Level-3.png)
+
+### Level 4
+![Level 4](scripts/assets/Level-4.png)
+
+### Level 5
+![Level 5](scripts/assets/Level-5.png)
+.
 ## Run it
 
 ```bash
