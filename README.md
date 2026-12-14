@@ -30,7 +30,7 @@ The original ball physics and its use of the Collision Engine 2D library are unc
 
 ```bash
 git clone https://github.com/Malcolm-28/going-down-remix.git
-cd <this-repo>
+cd going_down_remix
 python -m venv venv
 venv\Scripts\activate        # Windows (macOS/Linux: source venv/bin/activate)
 pip install -r requirements.txt
