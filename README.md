@@ -28,7 +28,7 @@ The original ball physics and its use of the Collision Engine 2D library are unc
 ## Gameplay
 
 ### Watch it in Action
->[![Video Gameplay](scripts/assets/Level-1.png)](scripts/assets/Video%20Gameplay%20for%20Going%20Down%20Game.mp4)
+[![Video Gameplay](scripts/assets/Level-1.png)](scripts/assets/Gameplay.mp4)
 ### Level 1
 ![Level 1](scripts/assets/Level-1.png)
 
