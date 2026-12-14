@@ -1,0 +1,2 @@
+pygame-ce
+collision_engine_2d @ git+https://github.com/NunchakusLei/collision-engine-2d
