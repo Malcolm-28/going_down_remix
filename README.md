@@ -84,3 +84,11 @@ and license notice**, which credits both Chenrui Lei (original) and the remix au
 
 Collision Engine 2D is a separate library under the Apache License 2.0. It is
 installed from its own repository and is not copied into this project.
+
+### AI Assistance
+This remix was built by me, with AI used as a learning /  debugging helper for :
+-Fixing movement bugs (left/right speed stacking)
+-Adding the slam-down mechanic
+-Learning Github Desktop, Cloning and README setup
+
+All gameplay desisions, level designs and final code were reviewed and tested by me.
