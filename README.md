@@ -22,6 +22,7 @@ The original ball physics and its use of the Collision Engine 2D library are unc
 |---|---|
 | A | move left |
 | D | move right |
+| s | Drop down |
 | Space | jump |
 | R | restart |
 
